@@ -581,7 +581,7 @@ def main() -> None:
 
     # Module 1: Factory Optimization Simulator
     with tab1:
-        st.subheader(f"Module 1: Factory Optimization Simulator — {selected_product}")
+        st.subheader(f"Module 1: Factory Optimization Simulator - {selected_product}")
         prod_slice = filtered_df[filtered_df["Product Name"] == selected_product]
         baseline_factory = PRODUCT_FACTORY_MAP[selected_product]["factory"]
         baseline_div = PRODUCT_FACTORY_MAP[selected_product]["division"]
@@ -784,7 +784,7 @@ def main() -> None:
 
     # Module 2: What-If Scenario Analysis
     with tab2:
-        st.subheader("Module 2: What-If Scenario Analysis — Current vs. Recommended & Custom Assignments")
+        st.subheader("Module 2: What-If Scenario Analysis - Current vs. Recommended & Custom Assignments")
 
         with st.container(border=True):
             st.markdown("#### Custom What-If Assignment Tester (Interactive Override)")
@@ -1093,7 +1093,7 @@ def main() -> None:
                 color="Lead Time Reduction (%)",
                 color_continuous_scale="Viridis",
                 orientation="h",
-                title=f"Expected Freight Savings ($) & Lead-Time Gain (%) — Top {len(rec_show)} Recommendations",
+                title=f"Expected Freight Savings ($) & Lead-Time Gain (%) - Top {len(rec_show)} Recommendations",
                 height=max(360, 28 * len(rec_show) + 120),
             )
             fig_top.update_layout(paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)")
@@ -1109,7 +1109,7 @@ def main() -> None:
 
     # Module 4: Risk & Impact Panel
     with tab4:
-        st.subheader("Module 4: Risk & Impact Panel — Profit Safety & High-Risk Reassignment Warnings")
+        st.subheader("Module 4: Risk & Impact Panel - Profit Safety & High-Risk Reassignment Warnings")
         risk_filter = st.pills(
             "Filter by Risk Level (Click to Toggle)",
             options=["High", "Medium", "Low"],
@@ -1182,7 +1182,7 @@ def main() -> None:
                     st.markdown(
                         f"""
                         <div class="alert-box-high">
-                            <strong>HIGH RISK — {row['Region']} | {row['Product Name']}</strong> (n={row['Orders']}, Margin={margin_pct:.1f}%)<br/>
+                            <strong>HIGH RISK - {row['Region']} | {row['Product Name']}</strong> (n={row['Orders']}, Margin={margin_pct:.1f}%)<br/>
                             <small>{row['Alerts']} | <em>Playbook: Restrict expedited air tiers & fulfill locally within &lt;1,000 km.</em></small>
                         </div>
                         """,
@@ -1193,7 +1193,7 @@ def main() -> None:
                     st.markdown(
                         f"""
                         <div class="alert-box-med">
-                            <strong>MEDIUM RISK — {row['Region']} | {row['Product Name']}</strong> (n={row['Orders']}, Conf={row['Confidence Score']:.1f})<br/>
+                            <strong>MEDIUM RISK - {row['Region']} | {row['Product Name']}</strong> (n={row['Orders']}, Conf={row['Confidence Score']:.1f})<br/>
                             <small>{row['Alerts']} | <em>Playbook: Run 90-day pilot before reallocating factory tooling.</em></small>
                         </div>
                         """,
@@ -1287,7 +1287,7 @@ def main() -> None:
                 x="importance",
                 y="feature",
                 orientation="h",
-                title=f"Top 10 Feature Importances — {model_sum['best_model']}",
+                title=f"Top 10 Feature Importances - {model_sum['best_model']}",
                 color="importance",
                 color_continuous_scale="Purples",
                 height=340,

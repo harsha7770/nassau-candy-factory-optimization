@@ -27,9 +27,7 @@ def main() -> None:
     with open(ARTIFACTS_DIR / "modeling_summary.json", encoding="utf-8") as f:
         model_sum = json.load(f)
 
-    # ------------------------------------------------------------------
     # Figure 1: Factory Order Volume vs Mean & Excess Shipping Distance
-    # ------------------------------------------------------------------
     fac_stats = (
         df.groupby("Origin Factory", as_index=False)
         .agg(
@@ -71,9 +69,7 @@ def main() -> None:
     fig.savefig(FIGURES_DIR / "fig1_eda_factory_distance_orders.png", dpi=220, bbox_inches="tight")
     plt.close(fig)
 
-    # ------------------------------------------------------------------
     # Figure 2: Recovered Lead Time by Ship Mode & Region
-    # ------------------------------------------------------------------
     fig, axes = plt.subplots(1, 2, figsize=(13.5, 5.2))
     mode_order = ["Same Day", "First Class", "Second Class", "Standard Class"]
     sns.boxplot(data=df, x="Ship Mode", y="lead_time_days", order=mode_order, ax=axes[0], color="#7c3658")
@@ -91,9 +87,7 @@ def main() -> None:
     fig.savefig(FIGURES_DIR / "fig2_lead_time_by_mode_and_region.png", dpi=220, bbox_inches="tight")
     plt.close(fig)
 
-    # ------------------------------------------------------------------
     # Figure 3: Model Comparison & Feature Importances
-    # ------------------------------------------------------------------
     fig, axes = plt.subplots(1, 2, figsize=(13.5, 5.2))
     mc_melt = model_comp.melt(id_vars="model", value_vars=["test_rmse", "test_mae", "test_r2"], var_name="Metric", value_name="Score")
     mc_melt["Metric"] = mc_melt["Metric"].map({"test_rmse": "Holdout RMSE (d)", "test_mae": "Holdout MAE (d)", "test_r2": "Holdout R²"})
@@ -114,9 +108,7 @@ def main() -> None:
     fig.savefig(FIGURES_DIR / "fig3_model_comparison_feature_importance.png", dpi=220, bbox_inches="tight")
     plt.close(fig)
 
-    # ------------------------------------------------------------------
     # Figure 4: Route Clustering & Region-Product Lead Time Savings Heatmap
-    # ------------------------------------------------------------------
     fig, axes = plt.subplots(1, 2, figsize=(14.5, 6.0))
     sns.scatterplot(
         data=route_clusters,
@@ -142,9 +134,7 @@ def main() -> None:
     fig.savefig(FIGURES_DIR / "fig4_route_clusters_and_heatmap.png", dpi=220, bbox_inches="tight")
     plt.close(fig)
 
-    # ------------------------------------------------------------------
     # Figure 5: Top Reallocation Freight Savings & Regional Improvement
-    # ------------------------------------------------------------------
     fig, axes = plt.subplots(1, 2, figsize=(13.8, 5.4))
     reg_df = (
         rp_recs.groupby("Region", as_index=False)
