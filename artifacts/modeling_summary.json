@@ -1,0 +1,229 @@
+{
+  "best_model": "Random Forest Regressor",
+  "selection_rationale": "Random Forest Regressor achieved the lowest holdout RMSE (0.9919) and highest cross-validated R2 (0.687) while providing transparent feature-importance attribution across Ship Mode, distance, and factory features.",
+  "n_train": 8153,
+  "n_test": 2039,
+  "models": [
+    {
+      "model": "Linear Regression",
+      "test_rmse": 1.0133,
+      "test_mae": 0.8239,
+      "test_r2": 0.6663,
+      "train_rmse": 0.986,
+      "train_r2": 0.6782,
+      "cv_rmse_mean": 0.9937,
+      "cv_rmse_std": 0.0192,
+      "cv_r2_mean": 0.674
+    },
+    {
+      "model": "Random Forest Regressor",
+      "test_rmse": 0.9919,
+      "test_mae": 0.807,
+      "test_r2": 0.6803,
+      "train_rmse": 0.8825,
+      "train_r2": 0.7422,
+      "cv_rmse_mean": 0.9736,
+      "cv_rmse_std": 0.0193,
+      "cv_r2_mean": 0.687
+    },
+    {
+      "model": "Gradient Boosting Regressor",
+      "test_rmse": 0.9989,
+      "test_mae": 0.817,
+      "test_r2": 0.6757,
+      "train_rmse": 0.9278,
+      "train_r2": 0.7151,
+      "cv_rmse_mean": 0.9813,
+      "cv_rmse_std": 0.0193,
+      "cv_r2_mean": 0.6821
+    }
+  ],
+  "feature_importances": {
+    "Linear Regression": [
+      {
+        "feature": "cat__Ship Mode_Same Day",
+        "importance": 0.27728
+      },
+      {
+        "feature": "cat__Ship Mode_Standard Class",
+        "importance": 0.25681
+      },
+      {
+        "feature": "cat__Product Name_Nerds",
+        "importance": 0.06967
+      },
+      {
+        "feature": "cat__Ship Mode_Second Class",
+        "importance": 0.06772
+      },
+      {
+        "feature": "cat__Product Name_Fizzy Lifting Drinks",
+        "importance": 0.05595
+      },
+      {
+        "feature": "cat__Ship Mode_First Class",
+        "importance": 0.04724
+      },
+      {
+        "feature": "cat__Product Name_Laffy Taffy",
+        "importance": 0.02898
+      },
+      {
+        "feature": "cat__Product Name_Hair Toffee",
+        "importance": 0.02125
+      },
+      {
+        "feature": "cat__Product Name_SweeTARTS",
+        "importance": 0.02069
+      },
+      {
+        "feature": "cat__Origin Factory_Sugar Shack",
+        "importance": 0.02008
+      },
+      {
+        "feature": "cat__Product Name_Fun Dip",
+        "importance": 0.01586
+      },
+      {
+        "feature": "cat__Origin Factory_The Other Factory",
+        "importance": 0.01363
+      },
+      {
+        "feature": "cat__Division_Sugar",
+        "importance": 0.01361
+      },
+      {
+        "feature": "cat__Product Name_Everlasting Gobstopper",
+        "importance": 0.01244
+      },
+      {
+        "feature": "cat__Origin Factory_Secret Factory",
+        "importance": 0.01026
+      }
+    ],
+    "Random Forest Regressor": [
+      {
+        "feature": "cat__Ship Mode_Standard Class",
+        "importance": 0.71709
+      },
+      {
+        "feature": "cat__Ship Mode_Same Day",
+        "importance": 0.15407
+      },
+      {
+        "feature": "num__distance_km",
+        "importance": 0.0322
+      },
+      {
+        "feature": "cat__Ship Mode_First Class",
+        "importance": 0.02185
+      },
+      {
+        "feature": "cat__Ship Mode_Second Class",
+        "importance": 0.02165
+      },
+      {
+        "feature": "num__order_month",
+        "importance": 0.01334
+      },
+      {
+        "feature": "num__order_dayofweek",
+        "importance": 0.0094
+      },
+      {
+        "feature": "num__Cost",
+        "importance": 0.00687
+      },
+      {
+        "feature": "num__Gross Profit",
+        "importance": 0.00655
+      },
+      {
+        "feature": "num__Sales",
+        "importance": 0.00366
+      },
+      {
+        "feature": "num__unit_price",
+        "importance": 0.00198
+      },
+      {
+        "feature": "num__Units",
+        "importance": 0.00162
+      },
+      {
+        "feature": "num__gross_margin_pct",
+        "importance": 0.00159
+      },
+      {
+        "feature": "cat__Region_Interior",
+        "importance": 0.00131
+      },
+      {
+        "feature": "cat__Region_Atlantic",
+        "importance": 0.00125
+      }
+    ],
+    "Gradient Boosting Regressor": [
+      {
+        "feature": "cat__Ship Mode_Standard Class",
+        "importance": 0.73343
+      },
+      {
+        "feature": "cat__Ship Mode_Same Day",
+        "importance": 0.1571
+      },
+      {
+        "feature": "cat__Ship Mode_First Class",
+        "importance": 0.03391
+      },
+      {
+        "feature": "num__distance_km",
+        "importance": 0.02879
+      },
+      {
+        "feature": "cat__Ship Mode_Second Class",
+        "importance": 0.0129
+      },
+      {
+        "feature": "num__order_month",
+        "importance": 0.01038
+      },
+      {
+        "feature": "num__order_dayofweek",
+        "importance": 0.00511
+      },
+      {
+        "feature": "num__Cost",
+        "importance": 0.00465
+      },
+      {
+        "feature": "num__Gross Profit",
+        "importance": 0.00429
+      },
+      {
+        "feature": "num__Sales",
+        "importance": 0.00177
+      },
+      {
+        "feature": "cat__Region_Atlantic",
+        "importance": 0.00088
+      },
+      {
+        "feature": "num__Units",
+        "importance": 0.00084
+      },
+      {
+        "feature": "num__unit_price",
+        "importance": 0.0008
+      },
+      {
+        "feature": "cat__Region_Interior",
+        "importance": 0.00078
+      },
+      {
+        "feature": "num__gross_margin_pct",
+        "importance": 0.00077
+      }
+    ]
+  }
+}

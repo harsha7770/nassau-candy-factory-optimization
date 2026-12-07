@@ -1,0 +1,18 @@
+{
+  "total_orders_evaluated": 10192,
+  "baseline_avg_lead_time_days": 3.961,
+  "recommended_avg_lead_time_days": 3.313,
+  "lead_time_reduction_pct": 16.36,
+  "baseline_avg_distance_km": 2008.5,
+  "recommended_avg_distance_km": 915.1,
+  "distance_reduction_pct": 54.44,
+  "total_freight_savings_usd": 19892.5,
+  "baseline_net_profit_usd": 57080.01,
+  "recommended_net_profit_usd": 76972.51,
+  "net_profit_uplift_pct": 34.85,
+  "profit_impact_stability_pct": 100.0,
+  "scenario_confidence_score": 87.8,
+  "recommendation_coverage_pct": 63.42,
+  "n_reallocated_lanes": 43,
+  "n_total_lanes": 53
+}

@@ -1,0 +1,4 @@
+model,test_rmse,test_mae,test_r2,train_rmse,train_r2,cv_rmse_mean,cv_rmse_std,cv_r2_mean
+Random Forest Regressor,0.9919,0.807,0.6803,0.8825,0.7422,0.9736,0.0193,0.687
+Gradient Boosting Regressor,0.9989,0.817,0.6757,0.9278,0.7151,0.9813,0.0193,0.6821
+Linear Regression,1.0133,0.8239,0.6663,0.986,0.6782,0.9937,0.0192,0.674

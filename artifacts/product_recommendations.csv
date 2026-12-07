@@ -1,0 +1,16 @@
+Product Name,Division,Current Factory,Recommended Factory,Action,Orders,Curr Lead Time (d),Rec Lead Time (d),Lead Time Reduction (%),Curr Dist (km),Rec Dist (km),Dist Reduction (%),Freight Savings ($),Net Profit Delta ($),Profit Stability (%),Risk Reduction (%),Confidence Score,Composite Score,Risk Level,Alerts
+Everlasting Gobstopper,Sugar,Secret Factory,The Other Factory,Reassign to The Other Factory,3,3.902,3.603,7.64,1319.1,954.0,27.68,0.98,0.98,100.0,16.67,41.4,100.0,Medium,Low Sample Size (n=3): Lower statistical confidence
+Fizzy Lifting Drinks,Sugar,Sugar Shack,Secret Factory,Reassign to Secret Factory,6,4.106,3.712,9.58,1728.2,1172.2,32.17,5.42,5.42,100.0,25.0,52.0,100.0,Medium,Low Sample Size (n=6): Lower statistical confidence
+Laffy Taffy,Sugar,Sugar Shack,Wicked Choccy's,Reassign to Wicked Choccy's,10,3.973,3.584,9.8,1901.2,1289.1,32.19,10.67,10.67,100.0,20.0,52.6,100.0,Medium,Low Sample Size (n=10): Lower statistical confidence
+SweeTARTS,Sugar,Sugar Shack,Secret Factory,Reassign to Secret Factory,10,4.449,4.087,8.14,1759.2,1274.5,27.55,7.16,7.16,100.0,10.0,54.6,100.0,Medium,Low Sample Size (n=10): Lower statistical confidence
+Nerds,Sugar,Sugar Shack,Wicked Choccy's,Reassign to Wicked Choccy's,4,4.931,4.374,11.3,1924.4,1124.8,41.55,2.67,2.67,100.0,37.5,49.4,100.0,Medium,Low Sample Size (n=4): Lower statistical confidence
+Wonka Bar - Fudge Mallows,Chocolate,Lot's O' Nuts,Secret Factory,Reassign to Secret Factory,1818,3.964,3.582,9.65,2165.8,1520.8,29.78,1974.94,1974.94,100.0,27.04,82.1,96.26,Low,None
+Wonka Bar -Scrumdiddlyumptious,Chocolate,Lot's O' Nuts,Secret Factory,Reassign to Secret Factory,2062,3.926,3.554,9.49,2139.5,1537.6,28.13,2156.06,2156.06,100.0,26.16,81.8,96.22,Low,None
+Wonka Bar - Nutty Crunch Surprise,Chocolate,Lot's O' Nuts,Secret Factory,Reassign to Secret Factory,1810,3.925,3.546,9.67,2125.6,1503.6,29.26,2097.03,2097.03,100.0,24.61,82.1,96.04,Low,None
+Wonka Bar - Triple Dazzle Caramel,Chocolate,Wicked Choccy's,Secret Factory,Reassign to Secret Factory,2015,3.977,3.754,5.61,1885.2,1532.8,18.69,1332.52,1332.52,100.0,16.5,81.9,94.81,Low,None
+Wonka Bar - Milk Chocolate,Chocolate,Wicked Choccy's,Secret Factory,Reassign to Secret Factory,2137,4.04,3.832,5.15,1843.8,1512.8,17.95,1243.82,1243.82,100.0,14.3,81.5,94.55,Low,None
+Wonka Gum,Other,Secret Factory,Secret Factory,Retain at Secret Factory,120,3.706,3.706,0.0,1373.9,1373.9,0.0,0.0,0.0,100.0,0.0,88.0,94.29,High,Negative Net Profit under simulated freight
+Hair Toffee,Sugar,The Other Factory,Lot's O' Nuts,Reassign to Lot's O' Nuts,4,3.062,2.964,3.22,1751.2,1758.6,-0.42,2.62,2.62,100.0,0.0,39.4,92.5,Medium,Low Sample Size (n=4): Lower statistical confidence
+Fun Dip,Sugar,Sugar Shack,Secret Factory,Reassign to Secret Factory,3,3.656,3.308,9.53,1538.0,828.5,46.13,2.26,2.26,100.0,0.0,48.1,92.5,Medium,Low Sample Size (n=3): Lower statistical confidence
+Kazookles,Other,The Other Factory,The Other Factory,Retain at The Other Factory,96,3.723,3.723,0.0,1639.5,1639.5,0.0,0.0,0.0,100.0,0.0,87.0,88.98,High,Thin Margin (<20%): Vulnerable to freight spikes | Negative Net Profit under simulated freight
+Lickable Wallpaper,Other,Secret Factory,Secret Factory,Retain at Secret Factory,94,3.719,3.719,0.0,1520.7,1520.7,0.0,0.0,0.0,100.0,0.0,86.8,88.0,Low,None

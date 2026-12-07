@@ -1,0 +1,325 @@
+{
+  "route_clustering": {
+    "n_routes_clustered": 119,
+    "optimal_k": 4,
+    "silhouette_scores": {
+      "3": 0.2801,
+      "4": 0.3235,
+      "5": 0.3122
+    },
+    "clusters": [
+      {
+        "cluster_id": 0,
+        "n_routes": 44,
+        "total_orders": 4545,
+        "avg_lead_time": 3.929,
+        "avg_distance_km": 2839.347,
+        "avg_excess_distance_km": 2100.547,
+        "slow_order_pct": 38.346,
+        "avg_margin_pct": 67.424,
+        "cluster_name": "Suboptimal High-Excess-Distance Corridors"
+      },
+      {
+        "cluster_id": 1,
+        "n_routes": 61,
+        "total_orders": 5322,
+        "avg_lead_time": 3.927,
+        "avg_distance_km": 1163.131,
+        "avg_excess_distance_km": 381.039,
+        "slow_order_pct": 38.657,
+        "avg_margin_pct": 63.111,
+        "cluster_name": "Moderate Regional Transition Routes"
+      },
+      {
+        "cluster_id": 2,
+        "n_routes": 10,
+        "total_orders": 114,
+        "avg_lead_time": 4.804,
+        "avg_distance_km": 2524.959,
+        "avg_excess_distance_km": 1297.444,
+        "slow_order_pct": 71.438,
+        "avg_margin_pct": 68.331,
+        "cluster_name": "Congested Long-Haul Slow Routes"
+      },
+      {
+        "cluster_id": 3,
+        "n_routes": 4,
+        "total_orders": 51,
+        "avg_lead_time": 3.748,
+        "avg_distance_km": 1642.968,
+        "avg_excess_distance_km": 687.451,
+        "slow_order_pct": 31.944,
+        "avg_margin_pct": 9.778,
+        "cluster_name": "Low-Margin Vulnerable Routes"
+      }
+    ],
+    "top_slow_routes": [
+      {
+        "route_label": "Lot's O' Nuts -> District of Columbia",
+        "Region": "Atlantic",
+        "order_count": 8,
+        "avg_lead_time": 5.62,
+        "avg_distance_km": 3175.18,
+        "avg_excess_distance_km": 2330.77,
+        "slow_order_pct": 100.0,
+        "cluster_name": "Congested Long-Haul Slow Routes"
+      },
+      {
+        "route_label": "Lot's O' Nuts -> Maine",
+        "Region": "Atlantic",
+        "order_count": 6,
+        "avg_lead_time": 5.33,
+        "avg_distance_km": 3840.23,
+        "avg_excess_distance_km": 2134.69,
+        "slow_order_pct": 83.33,
+        "cluster_name": "Congested Long-Haul Slow Routes"
+      },
+      {
+        "route_label": "Wicked Choccy's -> Alberta",
+        "Region": "Pacific",
+        "order_count": 8,
+        "avg_lead_time": 5.0,
+        "avg_distance_km": 3430.67,
+        "avg_excess_distance_km": 2104.5,
+        "slow_order_pct": 100.0,
+        "cluster_name": "Congested Long-Haul Slow Routes"
+      },
+      {
+        "route_label": "Wicked Choccy's -> Montana",
+        "Region": "Pacific",
+        "order_count": 7,
+        "avg_lead_time": 4.86,
+        "avg_distance_km": 3029.94,
+        "avg_excess_distance_km": 1914.84,
+        "slow_order_pct": 71.43,
+        "cluster_name": "Suboptimal High-Excess-Distance Corridors"
+      },
+      {
+        "route_label": "Lot's O' Nuts -> New Mexico",
+        "Region": "Pacific",
+        "order_count": 18,
+        "avg_lead_time": 4.83,
+        "avg_distance_km": 608.49,
+        "avg_excess_distance_km": 0.0,
+        "slow_order_pct": 72.22,
+        "cluster_name": "Congested Long-Haul Slow Routes"
+      },
+      {
+        "route_label": "Lot's O' Nuts -> Prince Edward Island",
+        "Region": "Atlantic",
+        "order_count": 6,
+        "avg_lead_time": 4.67,
+        "avg_distance_km": 4385.57,
+        "avg_excess_distance_km": 2163.34,
+        "slow_order_pct": 66.67,
+        "cluster_name": "Congested Long-Haul Slow Routes"
+      },
+      {
+        "route_label": "Lot's O' Nuts -> South Dakota",
+        "Region": "Interior",
+        "order_count": 9,
+        "avg_lead_time": 4.67,
+        "avg_distance_km": 1770.93,
+        "avg_excess_distance_km": 1278.61,
+        "slow_order_pct": 66.67,
+        "cluster_name": "Congested Long-Haul Slow Routes"
+      },
+      {
+        "route_label": "Wicked Choccy's -> Quebec",
+        "Region": "Atlantic",
+        "order_count": 24,
+        "avg_lead_time": 4.67,
+        "avg_distance_km": 1748.78,
+        "avg_excess_distance_km": 197.95,
+        "slow_order_pct": 41.67,
+        "cluster_name": "Moderate Regional Transition Routes"
+      },
+      {
+        "route_label": "Lot's O' Nuts -> Alberta",
+        "Region": "Pacific",
+        "order_count": 16,
+        "avg_lead_time": 4.62,
+        "avg_distance_km": 2128.21,
+        "avg_excess_distance_km": 798.43,
+        "slow_order_pct": 62.5,
+        "cluster_name": "Congested Long-Haul Slow Routes"
+      },
+      {
+        "route_label": "Wicked Choccy's -> Indiana",
+        "Region": "Interior",
+        "order_count": 54,
+        "avg_lead_time": 4.59,
+        "avg_distance_km": 977.27,
+        "avg_excess_distance_km": 541.1,
+        "slow_order_pct": 62.96,
+        "cluster_name": "Moderate Regional Transition Routes"
+      }
+    ]
+  },
+  "region_product_clustering": {
+    "n_combinations": 53,
+    "optimal_k": 4,
+    "silhouette_scores": {
+      "3": 0.3165,
+      "4": 0.3397
+    },
+    "clusters": [
+      {
+        "cluster_id": 0,
+        "n_combos": 12,
+        "total_orders": 5944,
+        "avg_lead_time": 3.998,
+        "avg_distance_km": 1244.216,
+        "avg_excess_distance_km": 517.324,
+        "slow_order_pct": 41.013,
+        "avg_margin_pct": 67.14,
+        "cluster_name": "Moderate Regional Transition Routes"
+      },
+      {
+        "cluster_id": 1,
+        "n_combos": 7,
+        "total_orders": 13,
+        "avg_lead_time": 5.314,
+        "avg_distance_km": 2053.241,
+        "avg_excess_distance_km": 1471.264,
+        "slow_order_pct": 90.0,
+        "avg_margin_pct": 60.965,
+        "cluster_name": "Congested Long-Haul Slow Routes"
+      },
+      {
+        "cluster_id": 2,
+        "n_combos": 26,
+        "total_orders": 337,
+        "avg_lead_time": 3.425,
+        "avg_distance_km": 1454.089,
+        "avg_excess_distance_km": 667.802,
+        "slow_order_pct": 22.413,
+        "avg_margin_pct": 49.279,
+        "cluster_name": "Fast Proximity-Aligned Routes"
+      },
+      {
+        "cluster_id": 3,
+        "n_combos": 8,
+        "total_orders": 3898,
+        "avg_lead_time": 3.933,
+        "avg_distance_km": 3117.038,
+        "avg_excess_distance_km": 2309.468,
+        "slow_order_pct": 39.083,
+        "avg_margin_pct": 68.147,
+        "cluster_name": "Suboptimal High-Excess-Distance Corridors"
+      }
+    ],
+    "top_congested_combos": [
+      {
+        "Region": "Pacific",
+        "Product Name": "Wonka Bar - Milk Chocolate",
+        "Origin Factory": "Wicked Choccy's",
+        "order_count": 666,
+        "avg_lead_time": 4.06,
+        "avg_distance_km": 3450.75,
+        "avg_excess_distance_km": 2508.35,
+        "congestion_score": 82.36,
+        "cluster_name": "Suboptimal High-Excess-Distance Corridors"
+      },
+      {
+        "Region": "Gulf",
+        "Product Name": "Laffy Taffy",
+        "Origin Factory": "Sugar Shack",
+        "order_count": 2,
+        "avg_lead_time": 5.5,
+        "avg_distance_km": 2587.61,
+        "avg_excess_distance_km": 2137.55,
+        "congestion_score": 82.22,
+        "cluster_name": "Congested Long-Haul Slow Routes"
+      },
+      {
+        "Region": "Gulf",
+        "Product Name": "Fizzy Lifting Drinks",
+        "Origin Factory": "Sugar Shack",
+        "order_count": 1,
+        "avg_lead_time": 5.0,
+        "avg_distance_km": 2340.03,
+        "avg_excess_distance_km": 2134.7,
+        "congestion_score": 77.74,
+        "cluster_name": "Congested Long-Haul Slow Routes"
+      },
+      {
+        "Region": "Pacific",
+        "Product Name": "Fizzy Lifting Drinks",
+        "Origin Factory": "Sugar Shack",
+        "order_count": 1,
+        "avg_lead_time": 5.0,
+        "avg_distance_km": 2097.94,
+        "avg_excess_distance_km": 2009.4,
+        "congestion_score": 77.08,
+        "cluster_name": "Congested Long-Haul Slow Routes"
+      },
+      {
+        "Region": "Pacific",
+        "Product Name": "Wonka Bar - Triple Dazzle Caramel",
+        "Origin Factory": "Wicked Choccy's",
+        "order_count": 676,
+        "avg_lead_time": 3.94,
+        "avg_distance_km": 3474.35,
+        "avg_excess_distance_km": 2523.14,
+        "congestion_score": 76.98,
+        "cluster_name": "Suboptimal High-Excess-Distance Corridors"
+      },
+      {
+        "Region": "Gulf",
+        "Product Name": "Wonka Bar -Scrumdiddlyumptious",
+        "Origin Factory": "Lot's O' Nuts",
+        "order_count": 310,
+        "avg_lead_time": 4.02,
+        "avg_distance_km": 2704.42,
+        "avg_excess_distance_km": 2257.15,
+        "congestion_score": 76.13,
+        "cluster_name": "Suboptimal High-Excess-Distance Corridors"
+      },
+      {
+        "Region": "Pacific",
+        "Product Name": "Hair Toffee",
+        "Origin Factory": "The Other Factory",
+        "order_count": 2,
+        "avg_lead_time": 4.5,
+        "avg_distance_km": 2306.02,
+        "avg_excess_distance_km": 1952.06,
+        "congestion_score": 75.14,
+        "cluster_name": "Congested Long-Haul Slow Routes"
+      },
+      {
+        "Region": "Interior",
+        "Product Name": "Wonka Bar -Scrumdiddlyumptious",
+        "Origin Factory": "Lot's O' Nuts",
+        "order_count": 459,
+        "avg_lead_time": 4.13,
+        "avg_distance_km": 1874.73,
+        "avg_excess_distance_km": 1295.56,
+        "congestion_score": 71.98,
+        "cluster_name": "Moderate Regional Transition Routes"
+      },
+      {
+        "Region": "Pacific",
+        "Product Name": "Lickable Wallpaper",
+        "Origin Factory": "Secret Factory",
+        "order_count": 34,
+        "avg_lead_time": 4.03,
+        "avg_distance_km": 2401.27,
+        "avg_excess_distance_km": 1403.04,
+        "congestion_score": 70.28,
+        "cluster_name": "Fast Proximity-Aligned Routes"
+      },
+      {
+        "Region": "Interior",
+        "Product Name": "Wonka Bar - Milk Chocolate",
+        "Origin Factory": "Wicked Choccy's",
+        "order_count": 499,
+        "avg_lead_time": 4.11,
+        "avg_distance_km": 1395.99,
+        "avg_excess_distance_km": 844.53,
+        "congestion_score": 70.19,
+        "cluster_name": "Moderate Regional Transition Routes"
+      }
+    ]
+  }
+}
