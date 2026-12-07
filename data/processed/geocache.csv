@@ -1,0 +1,655 @@
+Country/Region,Postal Code,State/Province,lat,lon,geo_source
+United States,77095,Texas,29.8941,-95.6481,pgeocode_us
+United States,60540,Illinois,41.7662,-88.141,pgeocode_us
+United States,19143,Pennsylvania,39.9448,-75.2288,pgeocode_us
+United States,42420,Kentucky,37.8274,-87.5632,pgeocode_us
+United States,30605,Georgia,33.9321,-83.3525,pgeocode_us
+United States,90049,California,34.066,-118.474,pgeocode_us
+United States,77340,Texas,30.6448,-95.5798,pgeocode_us
+United States,78041,Texas,27.5569,-99.4907,pgeocode_us
+United States,22153,Virginia,38.7449,-77.237,pgeocode_us
+United States,19901,Delaware,39.1564,-75.4955,pgeocode_us
+United States,94109,California,37.7917,-122.4186,pgeocode_us
+United States,29464,South Carolina,32.8473,-79.8206,pgeocode_us
+United States,43055,Ohio,40.0724,-82.4046,pgeocode_us
+United States,71111,Louisiana,32.5449,-93.7038,pgeocode_us
+United States,19140,Pennsylvania,40.0118,-75.1456,pgeocode_us
+United States,30076,Georgia,34.0213,-84.3104,pgeocode_us
+United States,19134,Pennsylvania,39.9925,-75.1133,pgeocode_us
+United States,97477,Oregon,44.0611,-123.0153,pgeocode_us
+United States,85254,Arizona,33.6165,-111.9554,pgeocode_us
+United States,72401,Arkansas,35.833,-90.6965,pgeocode_us
+United States,48185,Michigan,42.3358,-83.3846,pgeocode_us
+United States,37167,Tennessee,35.9656,-86.5048,pgeocode_us
+United States,33180,Florida,25.9597,-80.1403,pgeocode_us
+Canada,M7A,Ontario,43.6641,-79.3889,pgeocode_ca
+United States,47905,Indiana,40.4001,-86.8602,pgeocode_us
+United States,89115,Nevada,36.2158,-115.0671,pgeocode_us
+United States,57701,South Dakota,44.1415,-103.2052,pgeocode_us
+United States,22304,Virginia,38.8149,-77.121,pgeocode_us
+United States,92037,California,32.8455,-117.2521,pgeocode_us
+United States,10024,New York,40.7864,-73.9764,pgeocode_us
+United States,48234,Michigan,42.4337,-83.0434,pgeocode_us
+United States,92691,California,33.6128,-117.6622,pgeocode_us
+United States,54302,Wisconsin,44.5025,-87.9771,pgeocode_us
+United States,33710,Florida,27.7898,-82.7243,pgeocode_us
+United States,98105,Washington,47.6633,-122.3022,pgeocode_us
+United States,92025,California,33.1101,-117.07,pgeocode_us
+United States,92024,California,33.0535,-117.2689,pgeocode_us
+United States,60441,Illinois,41.593,-88.0507,pgeocode_us
+United States,23320,Virginia,36.7352,-76.2384,pgeocode_us
+United States,7036,New Jersey,40.6354,-74.2556,pgeocode_us
+United States,89031,Nevada,36.2589,-115.1718,pgeocode_us
+United States,65203,Missouri,38.9348,-92.3639,pgeocode_us
+United States,94521,California,37.9575,-121.975,pgeocode_us
+United States,98103,Washington,47.6733,-122.3426,pgeocode_us
+United States,75220,Texas,32.8681,-96.8622,pgeocode_us
+United States,60653,Illinois,41.8196,-87.6126,pgeocode_us
+United States,79424,Texas,33.5159,-101.9344,pgeocode_us
+United States,76017,Texas,32.6555,-97.1599,pgeocode_us
+United States,47374,Indiana,39.8324,-84.8936,pgeocode_us
+United States,60098,Illinois,42.3198,-88.4477,pgeocode_us
+United States,92553,California,33.9157,-117.2351,pgeocode_us
+United States,79907,Texas,31.7089,-106.3293,pgeocode_us
+United States,97504,Oregon,42.3363,-122.8398,pgeocode_us
+United States,43229,Ohio,40.0839,-82.9726,pgeocode_us
+United States,60126,Illinois,41.8927,-87.941,pgeocode_us
+United States,98115,Washington,47.6849,-122.2968,pgeocode_us
+United States,77036,Texas,29.6984,-95.5405,pgeocode_us
+United States,10035,New York,40.8011,-73.9371,pgeocode_us
+United States,10009,New York,40.7262,-73.9796,pgeocode_us
+United States,19120,Pennsylvania,40.0343,-75.1213,pgeocode_us
+United States,28403,North Carolina,34.2237,-77.8862,pgeocode_us
+United States,33063,Florida,26.2674,-80.2092,pgeocode_us
+United States,29203,South Carolina,34.0635,-81.0265,pgeocode_us
+United States,10701,New York,40.9461,-73.8669,pgeocode_us
+United States,98198,Washington,47.3929,-122.3129,pgeocode_us
+United States,80219,Colorado,39.6956,-105.0341,pgeocode_us
+United States,48073,Michigan,42.519,-83.157,pgeocode_us
+United States,40475,Kentucky,37.7546,-84.2955,pgeocode_us
+United States,95661,California,38.7346,-121.234,pgeocode_us
+Canada,T2C,Alberta,50.987,-113.9634,pgeocode_ca
+United States,92646,California,33.6654,-117.9686,pgeocode_us
+United States,84321,Utah,41.747,-111.8226,pgeocode_us
+United States,32216,Florida,30.2787,-81.5831,pgeocode_us
+United States,33614,Florida,28.0091,-82.5034,pgeocode_us
+United States,27604,North Carolina,35.8334,-78.5799,pgeocode_us
+United States,55044,Minnesota,44.6749,-93.2578,pgeocode_us
+United States,39212,Mississippi,32.2435,-90.2612,pgeocode_us
+United States,75217,Texas,32.7244,-96.6755,pgeocode_us
+United States,94110,California,37.7509,-122.4153,pgeocode_us
+United States,91505,California,34.169,-118.3442,pgeocode_us
+United States,33801,Florida,28.0381,-81.9392,pgeocode_us
+United States,37918,Tennessee,36.0501,-83.9226,pgeocode_us
+United States,45011,Ohio,39.4059,-84.5221,pgeocode_us
+United States,28806,North Carolina,35.5808,-82.6078,pgeocode_us
+United States,85705,Arizona,32.2691,-110.9845,pgeocode_us
+United States,46368,Indiana,41.5672,-87.1757,pgeocode_us
+United States,27405,North Carolina,36.1214,-79.7733,pgeocode_us
+United States,33445,Florida,26.4564,-80.1054,pgeocode_us
+United States,90036,California,34.0699,-118.3492,pgeocode_us
+United States,93727,California,36.7528,-119.7061,pgeocode_us
+United States,94122,California,37.7593,-122.4836,pgeocode_us
+United States,91767,California,34.0812,-117.7362,pgeocode_us
+United States,45503,Ohio,39.9528,-83.7804,pgeocode_us
+United States,50315,Iowa,41.5444,-93.6192,pgeocode_us
+United States,87105,New Mexico,35.0448,-106.6893,pgeocode_us
+United States,75023,Texas,33.055,-96.7365,pgeocode_us
+United States,78521,Texas,25.9221,-97.4612,pgeocode_us
+United States,11561,New York,40.5877,-73.6595,pgeocode_us
+United States,55124,Minnesota,44.7497,-93.2029,pgeocode_us
+United States,60610,Illinois,41.9033,-87.6336,pgeocode_us
+United States,94591,California,38.0985,-122.2124,pgeocode_us
+United States,2151,Massachusetts,42.4138,-71.0052,pgeocode_us
+United States,23464,Virginia,36.7978,-76.1759,pgeocode_us
+United States,90008,California,34.0116,-118.3411,pgeocode_us
+United States,48205,Michigan,42.4313,-82.9813,pgeocode_us
+United States,70506,Louisiana,30.2077,-92.0656,pgeocode_us
+United States,48127,Michigan,42.3353,-83.2864,pgeocode_us
+United States,62521,Illinois,39.8395,-88.9465,pgeocode_us
+United States,90004,California,34.0762,-118.3029,pgeocode_us
+United States,17602,Pennsylvania,40.0335,-76.2844,pgeocode_us
+United States,36608,Alabama,30.6817,-88.2945,pgeocode_us
+United States,30062,Georgia,34.0025,-84.4633,pgeocode_us
+United States,35601,Alabama,34.5896,-86.9887,pgeocode_us
+United States,43615,Ohio,41.6492,-83.6706,pgeocode_us
+United States,85301,Arizona,33.5311,-112.1767,pgeocode_us
+United States,85224,Arizona,33.3301,-111.8632,pgeocode_us
+United States,83501,Idaho,46.3646,-116.8609,pgeocode_us
+United States,59405,Montana,47.495,-111.2502,pgeocode_us
+United States,78745,Texas,30.2063,-97.7956,pgeocode_us
+United States,90278,California,33.8707,-118.3715,pgeocode_us
+United States,95240,California,38.1222,-121.2555,pgeocode_us
+United States,47401,Indiana,39.1401,-86.5083,pgeocode_us
+United States,21215,Maryland,39.3446,-76.6794,pgeocode_us
+United States,95123,California,37.2458,-121.8306,pgeocode_us
+United States,22204,Virginia,38.859,-77.0997,pgeocode_us
+United States,90045,California,33.9631,-118.3941,pgeocode_us
+United States,77070,Texas,29.9781,-95.5803,pgeocode_us
+United States,12180,New York,42.7287,-73.6683,pgeocode_us
+United States,91776,California,34.089,-118.0955,pgeocode_us
+United States,14701,New York,42.0928,-79.244,pgeocode_us
+United States,38109,Tennessee,35.0425,-90.0732,pgeocode_us
+United States,70601,Louisiana,30.2285,-93.188,pgeocode_us
+United States,14609,New York,43.174,-77.5637,pgeocode_us
+United States,40214,Kentucky,38.1593,-85.778,pgeocode_us
+United States,54915,Wisconsin,44.2425,-88.3564,pgeocode_us
+United States,6457,Connecticut,41.5569,-72.6652,pgeocode_us
+United States,49201,Michigan,42.2545,-84.3875,pgeocode_us
+United States,78207,Texas,29.4229,-98.526,pgeocode_us
+United States,61032,Illinois,42.2991,-89.6345,pgeocode_us
+United States,1841,Massachusetts,42.7115,-71.167,pgeocode_us
+Canada,M3C,Ontario,43.7334,-79.3329,pgeocode_ca
+United States,98031,Washington,47.388,-122.1932,pgeocode_us
+United States,76106,Texas,32.7968,-97.356,pgeocode_us
+United States,13601,New York,43.9743,-75.9122,pgeocode_us
+United States,53209,Wisconsin,43.1188,-87.9478,pgeocode_us
+United States,2038,Massachusetts,42.0935,-71.4058,pgeocode_us
+United States,33012,Florida,25.8654,-80.3059,pgeocode_us
+United States,84084,Utah,40.6254,-111.9677,pgeocode_us
+United States,94601,California,37.7806,-122.2166,pgeocode_us
+United States,54703,Wisconsin,44.8346,-91.5159,pgeocode_us
+United States,44312,Ohio,41.0334,-81.4385,pgeocode_us
+United States,44105,Ohio,41.4509,-81.619,pgeocode_us
+United States,48640,Michigan,43.6376,-84.268,pgeocode_us
+United States,3820,New Hampshire,43.1888,-70.8868,pgeocode_us
+United States,78666,Texas,29.8754,-97.9404,pgeocode_us
+Canada,V6Z,British Columbia,49.2767,-123.13,pgeocode_ca
+Canada,H1A,Quebec,45.6753,-73.5016,pgeocode_ca
+United States,98006,Washington,47.5614,-122.1552,pgeocode_us
+United States,60623,Illinois,41.849,-87.7157,pgeocode_us
+United States,84107,Utah,40.6568,-111.8904,pgeocode_us
+United States,92105,California,32.7423,-117.0947,pgeocode_us
+United States,60089,Illinois,42.1598,-87.9644,pgeocode_us
+United States,23223,Virginia,37.5477,-77.3948,pgeocode_us
+United States,72209,Arkansas,34.6725,-92.3529,pgeocode_us
+United States,8701,New Jersey,40.085,-74.2042,pgeocode_us
+United States,84057,Utah,40.3134,-111.6953,pgeocode_us
+United States,60505,Illinois,41.7582,-88.2971,pgeocode_us
+United States,61604,Illinois,40.7111,-89.6324,pgeocode_us
+United States,37620,Tennessee,36.5686,-82.1819,pgeocode_us
+United States,90032,California,34.0818,-118.1753,pgeocode_us
+United States,22801,Virginia,38.4489,-78.8714,pgeocode_us
+United States,46544,Indiana,41.6507,-86.1623,pgeocode_us
+United States,11550,New York,40.7049,-73.6176,pgeocode_us
+United States,19711,Delaware,39.7011,-75.7375,pgeocode_us
+Canada,B3H,Nova Scotia,44.6344,-63.5822,pgeocode_ca
+United States,73505,Oklahoma,34.6179,-98.4552,pgeocode_us
+United States,22980,Virginia,38.0774,-78.9035,pgeocode_us
+United States,6450,Connecticut,41.5334,-72.7997,pgeocode_us
+United States,81001,Colorado,38.2879,-104.5848,pgeocode_us
+United States,19013,Pennsylvania,39.8498,-75.3747,pgeocode_us
+United States,85023,Arizona,33.6324,-112.1118,pgeocode_us
+United States,55407,Minnesota,44.9378,-93.2545,pgeocode_us
+United States,80027,Colorado,39.9789,-105.1456,pgeocode_us
+United States,28027,North Carolina,35.4141,-80.6162,pgeocode_us
+United States,97301,Oregon,44.949,-123.004,pgeocode_us
+United States,38671,Mississippi,34.9771,-89.9992,pgeocode_us
+United States,45231,Ohio,39.2418,-84.5437,pgeocode_us
+United States,10011,New York,40.7402,-73.9996,pgeocode_us
+United States,32725,Florida,28.8989,-81.2473,pgeocode_us
+United States,7060,New Jersey,40.6152,-74.415,pgeocode_us
+United States,80013,Colorado,39.6575,-104.7846,pgeocode_us
+United States,32137,Florida,29.5565,-81.219,pgeocode_us
+United States,92020,California,32.7928,-116.9665,pgeocode_us
+United States,14215,New York,42.9335,-78.8115,pgeocode_us
+United States,7601,New Jersey,40.8882,-74.0503,pgeocode_us
+United States,14304,New York,43.0908,-78.9644,pgeocode_us
+United States,77573,Texas,29.5173,-95.0963,pgeocode_us
+United States,57103,South Dakota,43.5374,-96.6864,pgeocode_us
+United States,10801,New York,40.9166,-73.7877,pgeocode_us
+United States,6010,Connecticut,41.6823,-72.9302,pgeocode_us
+United States,92503,California,33.9208,-117.4589,pgeocode_us
+United States,68104,Nebraska,41.2919,-95.9999,pgeocode_us
+United States,30318,Georgia,33.7865,-84.4454,pgeocode_us
+United States,84020,Utah,40.5046,-111.881,pgeocode_us
+United States,32712,Florida,28.712,-81.5136,pgeocode_us
+United States,28205,North Carolina,35.22,-80.7881,pgeocode_us
+United States,65807,Missouri,37.1668,-93.3085,pgeocode_us
+United States,4401,Maine,44.8242,-68.7918,pgeocode_us
+United States,84062,Utah,40.372,-111.7333,pgeocode_us
+United States,77590,Texas,29.397,-94.9203,pgeocode_us
+United States,48183,Michigan,42.1382,-83.2179,pgeocode_us
+United States,95687,California,38.3482,-121.9538,pgeocode_us
+Canada,M5H,Ontario,43.6496,-79.3833,pgeocode_ca
+United States,30188,Georgia,34.106,-84.5117,pgeocode_us
+United States,33021,Florida,26.0218,-80.1891,pgeocode_us
+United States,6824,Connecticut,41.1692,-73.2681,pgeocode_us
+United States,75081,Texas,32.9462,-96.7058,pgeocode_us
+United States,31907,Georgia,32.4779,-84.898,pgeocode_us
+Canada,H1B,Quebec,45.632,-73.5075,pgeocode_ca
+United States,23666,Virginia,37.0462,-76.4096,pgeocode_us
+United States,44107,Ohio,41.4847,-81.8018,pgeocode_us
+United States,63301,Missouri,38.8014,-90.5065,pgeocode_us
+United States,33161,Florida,25.8934,-80.1758,pgeocode_us
+United States,49505,Michigan,43.012,-85.6309,pgeocode_us
+United States,11572,New York,40.6362,-73.6375,pgeocode_us
+United States,59102,Montana,45.7813,-108.5727,pgeocode_us
+United States,42301,Kentucky,37.7513,-87.1554,pgeocode_us
+United States,33178,Florida,25.8141,-80.3549,pgeocode_us
+United States,87505,New Mexico,35.6219,-105.8688,pgeocode_us
+United States,72701,Arkansas,36.052,-94.1534,pgeocode_us
+United States,43402,Ohio,41.3815,-83.6507,pgeocode_us
+United States,74133,Oklahoma,36.0467,-95.8841,pgeocode_us
+United States,60543,Illinois,41.6849,-88.3453,pgeocode_us
+United States,95051,California,37.3483,-121.9844,pgeocode_us
+United States,99301,Washington,46.2492,-119.1044,pgeocode_us
+United States,75701,Texas,32.3254,-95.2922,pgeocode_us
+United States,31204,Georgia,32.8424,-83.6766,pgeocode_us
+United States,1852,Massachusetts,42.6344,-71.2983,pgeocode_us
+United States,43130,Ohio,39.7187,-82.6031,pgeocode_us
+United States,48227,Michigan,42.3883,-83.1937,pgeocode_us
+United States,27834,North Carolina,35.6192,-77.3975,pgeocode_us
+United States,97030,Oregon,45.5154,-122.4203,pgeocode_us
+United States,7011,New Jersey,40.8789,-74.1425,pgeocode_us
+Canada,H1C,Quebec,45.6656,-73.5367,pgeocode_ca
+United States,93030,California,34.2141,-119.175,pgeocode_us
+United States,66062,Kansas,38.8733,-94.7752,pgeocode_us
+United States,27511,North Carolina,35.7641,-78.7786,pgeocode_us
+United States,45014,Ohio,39.3266,-84.5479,pgeocode_us
+United States,79762,Texas,31.889,-102.3548,pgeocode_us
+United States,85281,Arizona,33.4227,-111.9261,pgeocode_us
+United States,78415,Texas,27.7262,-97.4078,pgeocode_us
+United States,91911,California,32.6084,-117.0565,pgeocode_us
+United States,90805,California,33.8635,-118.1801,pgeocode_us
+United States,21044,Maryland,39.2141,-76.8788,pgeocode_us
+United States,61701,Illinois,40.4783,-88.9893,pgeocode_us
+Canada,M2N,Ontario,43.7673,-79.4111,pgeocode_ca
+United States,75043,Texas,32.8565,-96.5999,pgeocode_us
+United States,33433,Florida,26.3464,-80.1564,pgeocode_us
+United States,77041,Texas,29.8602,-95.5817,pgeocode_us
+United States,75150,Texas,32.8154,-96.6307,pgeocode_us
+United States,28314,North Carolina,35.0583,-79.008,pgeocode_us
+United States,37042,Tennessee,36.5853,-87.4186,pgeocode_us
+United States,33437,Florida,26.5312,-80.1418,pgeocode_us
+United States,89502,Nevada,39.4972,-119.7764,pgeocode_us
+United States,60201,Illinois,42.0546,-87.6943,pgeocode_us
+United States,27707,North Carolina,35.9631,-78.9315,pgeocode_us
+Canada,T1Y,Alberta,51.0823,-113.9578,pgeocode_ca
+Canada,T5A,Alberta,53.5931,-113.4077,pgeocode_ca
+United States,46203,Indiana,39.743,-86.1179,pgeocode_us
+United States,28540,North Carolina,34.7375,-77.4628,pgeocode_us
+United States,95336,California,37.8134,-121.2132,pgeocode_us
+United States,91104,California,34.1678,-118.1261,pgeocode_us
+United States,98026,Washington,47.8353,-122.327,pgeocode_us
+United States,10550,New York,40.9079,-73.838,pgeocode_us
+United States,2149,Massachusetts,42.4112,-71.0514,pgeocode_us
+United States,3301,New Hampshire,43.2185,-71.5277,pgeocode_us
+United States,44134,Ohio,41.3853,-81.7044,pgeocode_us
+United States,77705,Texas,30.0211,-94.1157,pgeocode_us
+United States,36116,Alabama,32.3129,-86.2421,pgeocode_us
+United States,71854,Arkansas,33.431,-93.8765,pgeocode_us
+United States,90712,California,33.8512,-118.1457,pgeocode_us
+Canada,V6G,British Columbia,49.299,-123.1408,pgeocode_ca
+United States,23602,Virginia,37.1132,-76.5179,pgeocode_us
+United States,91730,California,34.107,-117.5941,pgeocode_us
+United States,29730,South Carolina,34.9151,-81.0129,pgeocode_us
+United States,33311,Florida,26.1421,-80.1728,pgeocode_us
+United States,67846,Kansas,37.9769,-100.8621,pgeocode_us
+United States,47201,Indiana,39.2055,-85.9317,pgeocode_us
+United States,2920,Rhode Island,41.7716,-71.4659,pgeocode_us
+United States,44052,Ohio,41.4578,-82.171,pgeocode_us
+United States,85323,Arizona,33.4321,-112.3438,pgeocode_us
+United States,45040,Ohio,39.3357,-84.3149,pgeocode_us
+United States,7050,New Jersey,40.7692,-74.2355,pgeocode_us
+United States,97206,Oregon,45.484,-122.5973,pgeocode_us
+United States,44256,Ohio,41.1404,-81.8584,pgeocode_us
+United States,75061,Texas,32.8267,-96.9633,pgeocode_us
+United States,37211,Tennessee,36.0725,-86.724,pgeocode_us
+United States,54401,Wisconsin,44.9654,-89.7066,pgeocode_us
+United States,96003,California,40.6278,-122.353,pgeocode_us
+United States,19601,Pennsylvania,40.3466,-75.9351,pgeocode_us
+United States,53711,Wisconsin,43.0356,-89.4526,pgeocode_us
+United States,75007,Texas,33.0033,-96.882,pgeocode_us
+United States,77506,Texas,29.7009,-95.1989,pgeocode_us
+United States,37604,Tennessee,36.3107,-82.381,pgeocode_us
+United States,66502,Kansas,39.1938,-96.5858,pgeocode_us
+United States,56560,Minnesota,46.8677,-96.7572,pgeocode_us
+United States,75104,Texas,32.5885,-96.9438,pgeocode_us
+United States,60016,Illinois,42.0467,-87.8859,pgeocode_us
+United States,53132,Wisconsin,42.9017,-88.0086,pgeocode_us
+United States,84604,Utah,40.2607,-111.6549,pgeocode_us
+United States,19805,Delaware,39.7434,-75.5827,pgeocode_us
+United States,84106,Utah,40.7056,-111.8548,pgeocode_us
+United States,55433,Minnesota,45.1643,-93.3193,pgeocode_us
+United States,71203,Louisiana,32.553,-92.0422,pgeocode_us
+United States,60440,Illinois,41.6976,-88.0873,pgeocode_us
+United States,95823,California,38.4797,-121.4438,pgeocode_us
+United States,63116,Missouri,38.5814,-90.2625,pgeocode_us
+Canada,A0A,Newfoundland and Labrador,47.2195,-53.1448,pgeocode_ca
+United States,2895,Rhode Island,41.9846,-71.5194,pgeocode_us
+United States,94513,California,37.9324,-121.6894,pgeocode_us
+United States,13501,New York,43.0871,-75.2315,pgeocode_us
+United States,97224,Oregon,45.4094,-122.8014,pgeocode_us
+United States,11520,New York,40.6536,-73.5866,pgeocode_us
+United States,60076,Illinois,42.0362,-87.7328,pgeocode_us
+United States,32839,Florida,28.4871,-81.4082,pgeocode_us
+United States,20735,Maryland,38.7549,-76.9026,pgeocode_us
+United States,30328,Georgia,33.9335,-84.3958,pgeocode_us
+Canada,E1A,New Brunswick,46.0967,-64.7087,pgeocode_ca
+United States,73120,Oklahoma,35.5835,-97.5638,pgeocode_us
+Canada,V6B,British Columbia,49.2788,-123.1139,pgeocode_ca
+United States,85234,Arizona,33.3527,-111.7809,pgeocode_us
+United States,98502,Washington,47.1043,-123.0552,pgeocode_us
+United States,85204,Arizona,33.3992,-111.7896,pgeocode_us
+United States,83605,Idaho,43.6627,-116.7,pgeocode_us
+United States,43302,Ohio,40.5876,-83.1271,pgeocode_us
+United States,35630,Alabama,34.8305,-87.656,pgeocode_us
+United States,38401,Tennessee,35.6156,-87.038,pgeocode_us
+United States,75051,Texas,32.7115,-97.0069,pgeocode_us
+United States,80229,Colorado,39.8671,-104.9227,pgeocode_us
+Canada,V5K,British Columbia,49.2807,-123.0397,pgeocode_ca
+United States,77642,Texas,29.9212,-93.927,pgeocode_us
+United States,80906,Colorado,38.7902,-104.8199,pgeocode_us
+United States,1915,Massachusetts,42.5608,-70.8759,pgeocode_us
+United States,92804,California,33.8186,-117.9729,pgeocode_us
+United States,60174,Illinois,41.9194,-88.307,pgeocode_us
+United States,44240,Ohio,41.1449,-81.3498,pgeocode_us
+United States,55016,Minnesota,44.8308,-92.9393,pgeocode_us
+Canada,G1B,Quebec,46.9263,-71.2258,pgeocode_ca
+United States,48180,Michigan,42.2317,-83.2673,pgeocode_us
+Canada,C0A,Prince Edward Island,46.1668,-62.6487,pgeocode_ca
+United States,2908,Rhode Island,41.8383,-71.4377,pgeocode_us
+United States,77520,Texas,29.7461,-94.9653,pgeocode_us
+United States,55125,Minnesota,44.9197,-92.9439,pgeocode_us
+United States,60068,Illinois,42.0122,-87.8417,pgeocode_us
+United States,38134,Tennessee,35.1845,-89.8574,pgeocode_us
+United States,59715,Montana,45.6693,-111.0431,pgeocode_us
+United States,33407,Florida,26.7492,-80.0725,pgeocode_us
+United States,13440,New York,43.2193,-75.4498,pgeocode_us
+United States,23434,Virginia,36.7304,-76.5931,pgeocode_us
+United States,53142,Wisconsin,42.556,-87.8705,pgeocode_us
+United States,8861,New Jersey,40.5176,-74.2754,pgeocode_us
+United States,71901,Arkansas,34.5268,-92.9587,pgeocode_us
+United States,88001,New Mexico,32.2901,-106.7539,pgeocode_us
+United States,48310,Michigan,42.5648,-83.0701,pgeocode_us
+United States,1453,Massachusetts,42.5274,-71.7563,pgeocode_us
+United States,16602,Pennsylvania,40.5052,-78.3905,pgeocode_us
+United States,75019,Texas,32.9673,-96.9805,pgeocode_us
+United States,18018,Pennsylvania,40.6278,-75.3928,pgeocode_us
+United States,47362,Indiana,39.9208,-85.3663,pgeocode_us
+United States,33317,Florida,26.1122,-80.2264,pgeocode_us
+United States,95928,California,39.7224,-121.8113,pgeocode_us
+United States,84043,Utah,40.3958,-111.8506,pgeocode_us
+United States,36830,Alabama,32.5475,-85.4682,pgeocode_us
+United States,92404,California,34.1426,-117.2606,pgeocode_us
+United States,93534,California,34.6909,-118.1491,pgeocode_us
+United States,35810,Alabama,34.7784,-86.6091,pgeocode_us
+United States,91360,California,34.2092,-118.8739,pgeocode_us
+United States,29501,South Carolina,34.1838,-79.7728,pgeocode_us
+United States,98042,Washington,47.368,-122.1206,pgeocode_us
+United States,33065,Florida,26.2729,-80.2603,pgeocode_us
+United States,33142,Florida,25.813,-80.232,pgeocode_us
+United States,61761,Illinois,40.5124,-88.9883,pgeocode_us
+United States,48911,Michigan,42.6797,-84.5772,pgeocode_us
+United States,99207,Washington,47.6977,-117.3746,pgeocode_us
+United States,6360,Connecticut,41.5371,-72.0849,pgeocode_us
+United States,68701,Nebraska,42.0329,-97.4229,pgeocode_us
+United States,87401,New Mexico,36.7412,-108.1797,pgeocode_us
+United States,78501,Texas,26.2154,-98.2359,pgeocode_us
+United States,47150,Indiana,38.3089,-85.8221,pgeocode_us
+United States,93454,California,34.9545,-120.4325,pgeocode_us
+United States,32114,Florida,29.2012,-81.0371,pgeocode_us
+United States,20016,District of Columbia,38.9381,-77.086,pgeocode_us
+United States,45373,Ohio,40.0374,-84.2032,pgeocode_us
+United States,60477,Illinois,41.5825,-87.805,pgeocode_us
+United States,75002,Texas,33.0934,-96.6454,pgeocode_us
+United States,44221,Ohio,41.1401,-81.479,pgeocode_us
+United States,93010,California,34.2313,-119.0464,pgeocode_us
+United States,27893,North Carolina,35.727,-77.9227,pgeocode_us
+United States,60423,Illinois,41.5094,-87.8248,pgeocode_us
+United States,67212,Kansas,37.7007,-97.4383,pgeocode_us
+United States,76117,Texas,32.8087,-97.2709,pgeocode_us
+United States,6040,Connecticut,41.7777,-72.5244,pgeocode_us
+United States,7501,New Jersey,40.9143,-74.1671,pgeocode_us
+United States,83201,Idaho,42.8876,-112.4381,pgeocode_us
+United States,4240,Maine,44.0985,-70.1916,pgeocode_us
+United States,85345,Arizona,33.5761,-112.2344,pgeocode_us
+United States,84041,Utah,41.0879,-111.9704,pgeocode_us
+United States,30344,Georgia,33.6919,-84.448,pgeocode_us
+United States,30080,Georgia,33.8796,-84.5023,pgeocode_us
+United States,60188,Illinois,41.9178,-88.137,pgeocode_us
+United States,1040,Massachusetts,42.202,-72.6262,pgeocode_us
+United States,8360,New Jersey,39.4818,-75.0091,pgeocode_us
+United States,79109,Texas,35.1663,-101.8868,pgeocode_us
+United States,93309,California,35.3384,-119.0627,pgeocode_us
+United States,34952,Florida,27.2889,-80.298,pgeocode_us
+United States,60035,Illinois,42.1794,-87.8059,pgeocode_us
+United States,46614,Indiana,41.6255,-86.2433,pgeocode_us
+United States,39401,Mississippi,31.3146,-89.3065,pgeocode_us
+United States,63122,Missouri,38.5781,-90.4256,pgeocode_us
+United States,83704,Idaho,43.633,-116.2951,pgeocode_us
+United States,97756,Oregon,44.2767,-121.1896,pgeocode_us
+United States,55122,Minnesota,44.786,-93.2202,pgeocode_us
+United States,92399,California,34.0282,-117.0489,pgeocode_us
+United States,2740,Massachusetts,41.6347,-70.9372,pgeocode_us
+United States,41042,Kentucky,38.9941,-84.642,pgeocode_us
+United States,18103,Pennsylvania,40.5891,-75.4645,pgeocode_us
+United States,92563,California,33.569,-117.1783,pgeocode_us
+United States,76021,Texas,32.8536,-97.1358,pgeocode_us
+United States,49423,Michigan,42.7692,-86.1164,pgeocode_us
+United States,22901,Virginia,38.0936,-78.5611,pgeocode_us
+United States,55901,Minnesota,44.0496,-92.4896,pgeocode_us
+United States,33319,Florida,26.1848,-80.2406,pgeocode_us
+United States,92253,California,33.6685,-116.3081,pgeocode_us
+United States,92374,California,34.065,-117.1672,pgeocode_us
+United States,13021,New York,42.93,-76.5626,pgeocode_us
+United States,29406,South Carolina,32.9352,-80.0325,pgeocode_us
+United States,48146,Michigan,42.2422,-83.1807,pgeocode_us
+United States,2169,Massachusetts,42.2491,-70.9978,pgeocode_us
+United States,92054,California,33.2072,-117.3573,pgeocode_us
+United States,37064,Tennessee,35.9328,-86.8788,pgeocode_us
+United States,52001,Iowa,42.515,-90.6819,pgeocode_us
+United States,74012,Oklahoma,36.0447,-95.8079,pgeocode_us
+United States,61107,Illinois,42.2786,-89.0361,pgeocode_us
+United States,37130,Tennessee,35.8456,-86.3903,pgeocode_us
+United States,7002,New Jersey,40.6664,-74.1192,pgeocode_us
+United States,2138,Massachusetts,42.377,-71.1256,pgeocode_us
+United States,62301,Illinois,39.9307,-91.3763,pgeocode_us
+United States,97123,Oregon,45.4984,-122.957,pgeocode_us
+United States,20852,Maryland,39.0496,-77.1204,pgeocode_us
+United States,31088,Georgia,32.5934,-83.6416,pgeocode_us
+United States,48104,Michigan,42.2694,-83.7282,pgeocode_us
+United States,93101,California,34.4197,-119.7078,pgeocode_us
+United States,46060,Indiana,40.0563,-86.0163,pgeocode_us
+United States,48858,Michigan,43.6013,-84.7736,pgeocode_us
+United States,60462,Illinois,41.6194,-87.8423,pgeocode_us
+United States,89431,Nevada,39.5473,-119.7556,pgeocode_us
+United States,93905,California,36.6811,-121.6176,pgeocode_us
+United States,72032,Arkansas,35.0842,-92.4236,pgeocode_us
+United States,28110,North Carolina,35.0178,-80.5372,pgeocode_us
+United States,5401,Vermont,44.484,-73.2199,pgeocode_us
+United States,46226,Indiana,39.8326,-86.0836,pgeocode_us
+United States,55113,Minnesota,45.0139,-93.1571,pgeocode_us
+United States,59601,Montana,46.6131,-112.0213,pgeocode_us
+United States,37087,Tennessee,36.2098,-86.3024,pgeocode_us
+United States,87124,New Mexico,35.2493,-106.6818,pgeocode_us
+United States,75034,Texas,33.1499,-96.8241,pgeocode_us
+United States,7960,New Jersey,40.7952,-74.4873,pgeocode_us
+United States,38301,Tennessee,35.6102,-88.814,pgeocode_us
+United States,92530,California,33.6598,-117.3485,pgeocode_us
+United States,33024,Florida,26.0296,-80.2489,pgeocode_us
+United States,61821,Illinois,40.1073,-88.2788,pgeocode_us
+United States,48126,Michigan,42.3349,-83.1801,pgeocode_us
+United States,92704,California,33.7249,-117.909,pgeocode_us
+United States,32303,Florida,30.4874,-84.3189,pgeocode_us
+United States,92592,California,33.4983,-117.0958,pgeocode_us
+United States,92627,California,33.6483,-117.9155,pgeocode_us
+United States,60025,Illinois,42.0758,-87.8223,pgeocode_us
+United States,86442,Arizona,35.106,-114.5947,pgeocode_us
+United States,11757,New York,40.6884,-73.3745,pgeocode_us
+United States,54880,Wisconsin,46.7016,-92.0912,pgeocode_us
+United States,43017,Ohio,40.1093,-83.1146,pgeocode_us
+United States,93277,California,36.3114,-119.3065,pgeocode_us
+United States,59801,Montana,46.8563,-114.0252,pgeocode_us
+United States,20877,Maryland,39.1419,-77.189,pgeocode_us
+United States,98632,Washington,46.1514,-122.9634,pgeocode_us
+United States,7090,New Jersey,40.6479,-74.3451,pgeocode_us
+United States,39503,Mississippi,30.4601,-89.0886,pgeocode_us
+United States,8401,New Jersey,39.3664,-74.4317,pgeocode_us
+United States,85635,Arizona,31.5365,-110.2666,pgeocode_us
+United States,37421,Tennessee,35.025,-85.1459,pgeocode_us
+United States,7109,New Jersey,40.7946,-74.1631,pgeocode_us
+United States,54601,Wisconsin,43.7989,-91.2175,pgeocode_us
+United States,78664,Texas,30.5145,-97.668,pgeocode_us
+United States,1810,Massachusetts,42.6496,-71.1565,pgeocode_us
+United States,6460,Connecticut,41.2175,-73.0549,pgeocode_us
+United States,78550,Texas,26.1951,-97.689,pgeocode_us
+United States,94061,California,37.4647,-122.2304,pgeocode_us
+United States,77803,Texas,30.6913,-96.3714,pgeocode_us
+United States,2148,Massachusetts,42.4291,-71.0605,pgeocode_us
+United States,80122,Colorado,39.5814,-104.9557,pgeocode_us
+United States,63376,Missouri,38.7802,-90.6228,pgeocode_us
+United States,73071,Oklahoma,35.233,-97.4067,pgeocode_us
+United States,76051,Texas,32.9328,-97.0808,pgeocode_us
+United States,28052,North Carolina,35.2449,-81.2194,pgeocode_us
+Canada,V6E,British Columbia,49.2833,-123.1298,pgeocode_ca
+United States,65109,Missouri,38.5773,-92.2443,pgeocode_us
+United States,92672,California,33.4361,-117.6231,pgeocode_us
+United States,92345,California,34.4222,-117.3025,pgeocode_us
+United States,89015,Nevada,36.0357,-114.9718,pgeocode_us
+United States,24153,Virginia,37.2853,-80.0692,pgeocode_us
+United States,85364,Arizona,32.7015,-114.6424,pgeocode_us
+United States,6708,Connecticut,41.5511,-73.0645,pgeocode_us
+United States,2886,Rhode Island,41.7026,-71.4476,pgeocode_us
+United States,7055,New Jersey,40.8601,-74.1283,pgeocode_us
+United States,80134,Colorado,39.4895,-104.8447,pgeocode_us
+United States,80501,Colorado,40.1779,-105.1009,pgeocode_us
+United States,17403,Pennsylvania,39.9494,-76.713,pgeocode_us
+United States,48066,Michigan,42.5034,-82.9387,pgeocode_us
+United States,80020,Colorado,39.9245,-105.0609,pgeocode_us
+Canada,R0H,Manitoba,50.3458,-98.5152,pgeocode_ca
+United States,42104,Kentucky,36.9375,-86.4481,pgeocode_us
+United States,32503,Florida,30.4564,-87.2104,pgeocode_us
+United States,37075,Tennessee,36.3054,-86.6072,pgeocode_us
+United States,53214,Wisconsin,43.0215,-88.0176,pgeocode_us
+United States,70065,Louisiana,30.0252,-90.2522,pgeocode_us
+United States,95616,California,38.5538,-121.7418,pgeocode_us
+United States,78539,Texas,26.2792,-98.1832,pgeocode_us
+United States,80525,Colorado,40.5384,-105.0547,pgeocode_us
+United States,78577,Texas,26.1771,-98.187,pgeocode_us
+United States,53081,Wisconsin,43.741,-87.7247,pgeocode_us
+United States,80112,Colorado,39.5805,-104.9011,pgeocode_us
+United States,76706,Texas,31.5171,-97.1198,pgeocode_us
+United States,53186,Wisconsin,42.9993,-88.2196,pgeocode_us
+United States,40324,Kentucky,38.2117,-84.5562,pgeocode_us
+United States,52402,Iowa,42.0188,-91.6612,pgeocode_us
+United States,55106,Minnesota,44.9684,-93.0488,pgeocode_us
+United States,27360,North Carolina,35.8713,-80.0913,pgeocode_us
+United States,60090,Illinois,42.134,-87.9341,pgeocode_us
+United States,95207,California,38.0024,-121.3238,pgeocode_us
+United States,80004,Colorado,39.8141,-105.1177,pgeocode_us
+United States,83301,Idaho,42.5565,-114.4693,pgeocode_us
+United States,92677,California,33.5145,-117.7084,pgeocode_us
+United States,1752,Massachusetts,42.3509,-71.5434,pgeocode_us
+United States,98052,Washington,47.6718,-122.1232,pgeocode_us
+United States,95695,California,38.6816,-121.8052,pgeocode_us
+Canada,S0G,Saskatchewan,50.5767,-104.1,pgeocode_ca
+United States,52240,Iowa,41.6355,-91.5016,pgeocode_us
+United States,46350,Indiana,41.5994,-86.7077,pgeocode_us
+United States,92630,California,33.6437,-117.6868,pgeocode_us
+United States,33134,Florida,25.768,-80.2714,pgeocode_us
+United States,75056,Texas,33.094,-96.8836,pgeocode_us
+United States,98270,Washington,48.0656,-122.1562,pgeocode_us
+United States,77571,Texas,29.6884,-95.0513,pgeocode_us
+Canada,R3R,Manitoba,49.8546,-97.2874,pgeocode_ca
+United States,8302,New Jersey,39.3762,-75.1617,pgeocode_us
+United States,93405,California,35.2901,-120.6817,pgeocode_us
+United States,77301,Texas,30.3125,-95.4527,pgeocode_us
+United States,50322,Iowa,41.6295,-93.723,pgeocode_us
+United States,97405,Oregon,44.0185,-123.0998,pgeocode_us
+United States,82001,Wyoming,41.1437,-104.7962,pgeocode_us
+United States,60004,Illinois,42.112,-87.9792,pgeocode_us
+United States,98002,Washington,47.305,-122.2067,pgeocode_us
+United States,98661,Washington,45.6418,-122.6251,pgeocode_us
+United States,27217,North Carolina,36.1288,-79.4114,pgeocode_us
+United States,88220,New Mexico,32.4119,-104.2395,pgeocode_us
+United States,73034,Oklahoma,35.6665,-97.4798,pgeocode_us
+United States,90640,California,34.0133,-118.113,pgeocode_us
+United States,6484,Connecticut,41.3047,-73.1294,pgeocode_us
+United States,7017,New Jersey,40.7696,-74.2077,pgeocode_us
+United States,66212,Kansas,38.9568,-94.6832,pgeocode_us
+United States,28601,North Carolina,35.7576,-81.3289,pgeocode_us
+United States,76903,Texas,31.4707,-100.4386,pgeocode_us
+United States,52302,Iowa,42.0411,-91.5941,pgeocode_us
+United States,95037,California,37.1353,-121.6501,pgeocode_us
+United States,42071,Kentucky,36.6099,-88.3032,pgeocode_us
+United States,94509,California,37.9939,-121.8089,pgeocode_us
+United States,75080,Texas,32.966,-96.7452,pgeocode_us
+United States,68025,Nebraska,41.4416,-96.4945,pgeocode_us
+United States,46142,Indiana,39.6224,-86.149,pgeocode_us
+United States,33030,Florida,25.4766,-80.4839,pgeocode_us
+United States,90503,California,33.8397,-118.3542,pgeocode_us
+United States,92307,California,34.5291,-117.2132,pgeocode_us
+United States,27534,North Carolina,35.3664,-77.9221,pgeocode_us
+United States,3060,New Hampshire,42.7564,-71.4667,pgeocode_us
+United States,77536,Texas,29.6826,-95.1222,pgeocode_us
+United States,35401,Alabama,33.1969,-87.5627,pgeocode_us
+United States,32174,Florida,29.2833,-81.0882,pgeocode_us
+United States,76248,Texas,32.9276,-97.2489,pgeocode_us
+United States,35244,Alabama,33.3538,-86.8254,pgeocode_us
+United States,74403,Oklahoma,35.7411,-95.3449,pgeocode_us
+United States,72756,Arkansas,36.3363,-94.1148,pgeocode_us
+United States,33068,Florida,26.216,-80.2205,pgeocode_us
+United States,94533,California,38.2671,-122.0357,pgeocode_us
+United States,48237,Michigan,42.4662,-83.184,pgeocode_us
+United States,8901,New Jersey,40.4891,-74.4482,pgeocode_us
+United States,80634,Colorado,40.4109,-104.7541,pgeocode_us
+United States,34741,Florida,28.3051,-81.4242,pgeocode_us
+United States,32771,Florida,28.8013,-81.285,pgeocode_us
+United States,61832,Illinois,40.137,-87.6217,pgeocode_us
+United States,92683,California,33.7524,-117.9939,pgeocode_us
+United States,76063,Texas,32.5773,-97.1416,pgeocode_us
+United States,58103,North Dakota,46.8564,-96.8123,pgeocode_us
+United States,20707,Maryland,39.1077,-76.872,pgeocode_us
+United States,98226,Washington,48.7974,-122.4448,pgeocode_us
+United States,77489,Texas,29.5962,-95.5115,pgeocode_us
+United States,77581,Texas,29.5617,-95.2721,pgeocode_us
+United States,48307,Michigan,42.6593,-83.1225,pgeocode_us
+United States,55369,Minnesota,45.1284,-93.4589,pgeocode_us
+United States,27514,North Carolina,35.9203,-79.0372,pgeocode_us
+United States,80022,Colorado,39.8259,-104.9113,pgeocode_us
+United States,26003,West Virginia,40.1027,-80.6476,pgeocode_us
+United States,95610,California,38.6946,-121.2692,pgeocode_us
+United States,90660,California,33.9886,-118.0883,pgeocode_us
+United States,94403,California,37.5395,-122.2998,pgeocode_us
+United States,50701,Iowa,42.4778,-92.3661,pgeocode_us
+United States,46514,Indiana,41.7101,-85.9729,pgeocode_us
+United States,80538,Colorado,40.4262,-105.09,pgeocode_us
+United States,90301,California,33.955,-118.3556,pgeocode_us
+United States,91941,California,32.7604,-117.0115,pgeocode_us
+United States,95351,California,37.6236,-120.9966,pgeocode_us
+United States,64055,Missouri,39.0545,-94.4039,pgeocode_us
+United States,88101,New Mexico,34.4126,-103.2214,pgeocode_us
+United States,68801,Nebraska,40.9219,-98.3411,pgeocode_us
+United States,32935,Florida,28.1384,-80.6524,pgeocode_us
+United States,71603,Arkansas,34.1897,-92.0448,pgeocode_us
+United States,56301,Minnesota,45.541,-94.1819,pgeocode_us
+United States,33023,Florida,25.9894,-80.2153,pgeocode_us
+United States,44060,Ohio,41.6895,-81.3421,pgeocode_us
+United States,83642,Idaho,43.615,-116.3975,pgeocode_us
+United States,94526,California,37.814,-121.966,pgeocode_us
+United States,72762,Arkansas,36.1835,-94.1762,pgeocode_us
+United States,94086,California,37.3764,-122.0238,pgeocode_us
+United States,92236,California,33.675,-116.1772,pgeocode_us
+United States,57401,South Dakota,45.4661,-98.4856,pgeocode_us
+United States,33458,Florida,26.9339,-80.1201,pgeocode_us
+United States,94568,California,37.7166,-121.9226,pgeocode_us
+United States,43123,Ohio,39.8814,-83.0839,pgeocode_us
+United States,44035,Ohio,41.3724,-82.1051,pgeocode_us
+United States,21740,Maryland,39.632,-77.7372,pgeocode_us
+United States,48601,Michigan,43.4047,-83.9156,pgeocode_us
+United States,77840,Texas,30.6045,-96.3123,pgeocode_us
+United States,91761,California,34.0316,-117.6187,pgeocode_us
+United States,98059,Washington,47.5058,-122.1157,pgeocode_us
+United States,48187,Michigan,42.332,-83.4695,pgeocode_us
+United States,29483,South Carolina,33.028,-80.1739,pgeocode_us
+United States,64118,Missouri,39.2133,-94.5743,pgeocode_us
+United States,90604,California,33.9299,-118.0121,pgeocode_us
+United States,79605,Texas,32.432,-99.7724,pgeocode_us
+United States,52601,Iowa,40.8087,-91.117,pgeocode_us
+United States,60067,Illinois,42.1139,-88.0429,pgeocode_us
+United States,60302,Illinois,41.8925,-87.7895,pgeocode_us
+United States,32127,Florida,29.1383,-80.9956,pgeocode_us
+United States,6810,Connecticut,41.3917,-73.4532,pgeocode_us
+United States,98208,Washington,47.8948,-122.1987,pgeocode_us

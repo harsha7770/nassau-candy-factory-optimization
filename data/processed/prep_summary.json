@@ -1,0 +1,20 @@
+{
+  "raw_rows": 10194,
+  "clean_rows": 10192,
+  "outliers_removed": 2,
+  "lead_time_q1": 3.0,
+  "lead_time_q3": 5.0,
+  "lead_time_iqr": 2.0,
+  "lead_time_upper_fence": 8.0,
+  "raw_diff_min_days": 904,
+  "raw_diff_max_days": 1642,
+  "clean_lead_time_mean": 3.9605,
+  "clean_lead_time_std": 1.7415,
+  "mean_distance_km": 2008.5,
+  "mean_nearest_distance_km": 818.36,
+  "mean_excess_distance_km": 1190.14,
+  "pct_non_nearest_factory": 68.34,
+  "total_sales_usd": 141726.03,
+  "total_gross_profit_usd": 93402.8,
+  "total_freight_est_usd": 36322.79
+}
