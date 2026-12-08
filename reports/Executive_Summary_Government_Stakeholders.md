@@ -1,7 +1,7 @@
 # Executive Summary for Government & Public-Sector Stakeholders: Regional Freight Efficiency & Supply-Chain Utilization
 
 **Author:** Undi Chandra Harsha  
-**Role:** Data Analyst Intern (E-Commerce Domain)  
+**Role:** Data Analyst Intern (E-Commerce Analytics)  
 **Internship Start Date:** October 10, 2026  
 **Partner Reference:** [Nassau Candy Distributor](https://www.nassaucandy.com/)  
 

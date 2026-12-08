@@ -1,7 +1,7 @@
 # Nassau Candy Distributor: Factory Reallocation & Shipping Optimization
 
 **Author:** Undi Chandra Harsha  
-**Role:** Data Analyst Intern (E-Commerce Domain)  
+**Role:** Data Analyst Intern (E-Commerce Analytics)  
 **Internship Start Date:** October 10, 2026  
 
 ## Project Overview

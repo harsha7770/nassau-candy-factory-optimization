@@ -239,7 +239,7 @@ def main() -> None:
         """
         <div class="main-header">
             <h1>Nassau Candy Distributor: Factory Reallocation & Shipping Optimization</h1>
-            <p>E-Commerce & Wholesale Fulfillment Analytics | Prepared by Undi Chandra Harsha (Data Analyst Intern)</p>
+            <p>E-Commerce Analytics | Prepared by Undi Chandra Harsha (Data Analyst Intern)</p>
         </div>
         """,
         unsafe_allow_html=True,
@@ -1368,7 +1368,7 @@ def main() -> None:
 
     st.divider()
     st.caption(
-        "Project by Undi Chandra Harsha | Data Analyst Intern (E-Commerce Domain, Started Oct 10, 2026) | Unified Mentor Internship"
+        "Project by Undi Chandra Harsha | Data Analyst Intern (E-Commerce Analytics, Started Oct 10, 2026) | Unified Mentor Internship"
     )
 
 
